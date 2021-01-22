@@ -52,5 +52,13 @@
    - Loot table luck
 * **UNLUCK**
    - Loot table unluck
-* **SLOW**
-   - Decreases movement speed
+* **SLOW_FALLING**
+   - Slows entity fall rate
+* **CONDUIT_POWER**
+   - Effects granted by a nearby conduit. Includes enhanced underwater abilities
+* **DOLPHINS_GRACE**
+   - Squee'ek uh'k kk'kkkk squeek eee'eek
+* **BAD_OMEN**
+   - oof
+* **HERO_OF_THE_VILLAGE**
+   - \o/
