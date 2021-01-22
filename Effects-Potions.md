@@ -61,4 +61,8 @@
 * **BAD_OMEN**
    - oof
 * **HERO_OF_THE_VILLAGE**
-   - \o/
+   - \o/  
+
+***
+Source: [spigot-docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html#ABSORPTION)
+***
