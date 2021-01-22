@@ -1,4 +1,4 @@
-File structure:
+### File structure:
 ```
 JOBNAME:
   allowedTools:
@@ -25,7 +25,7 @@ JOBNAME:
       TOOLNAME: 1
       TOOLNAME: 1
 ```
-
+### configuration values explained:
 | config name | effect on the game | example |
 | --- | --- | --- |
 | JOBNAME | the name of the job you want the configuration below it to count | miner |
