@@ -38,5 +38,3 @@ JOBNAME:
 | denyCraft | The Items(and Blocks), players with that job cannot use (more info in next rows) | PICKAXE | 
 | denyCraft | based on "contain" => ban all pickaxes => PICKAXE (denies all items with the word PICKAXE in their name) | PICKAXE | 
 | denyCraft | you can deny specific items with their specific names | DIAMOND_PICKAXE | 
-| allowedTools | The Tools, players with that job can use (left click) | pickaxe | 
-| allowedTools | The Tools, players with that job can use (left click) | pickaxe | 
