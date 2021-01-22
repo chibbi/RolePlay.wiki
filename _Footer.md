@@ -1,0 +1,1 @@
+Source: [spigot-docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html#ABSORPTION)
